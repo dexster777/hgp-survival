@@ -1,0 +1,19 @@
+body {
+background-color: darkgrey;
+}
+
+.link {
+    color:green;
+    font-family: Ubuntu, "Helvetica Neue", Helvetica, sans-serif;
+}
+
+.api {
+    color:green;
+    font-family: Ubuntu, "Helvetica Neue", Helvetica, sans-serif;
+}
+.grif {
+    color:red ;
+}
+.txt {
+    font-family: Ubuntu, "Helvetica Neue", Helvetica, sans-serif;
+}
